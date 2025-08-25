@@ -1,0 +1,42 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.box1{
+    height: 200px;
+    width: 200px;
+     margin-bottom: 30px;
+}
+
+.box1 > input{
+    height: 200px;
+    width: 200px;
+}
+.box2{
+    height: 200px;
+    width: 200px;
+}
+
+.box2 > input{
+    height: 200px;
+    width: 200px;
+}
+
+.inner{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.result{
+    height: 100px;
+    width: 100px;
+    margin-top: 20px;
+}
+.result > input {
+    height: 100px;
+    width: 100px;
+}
